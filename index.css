@@ -1,0 +1,55 @@
+body {
+background-color: #1c2233;
+font-size: 18px;
+font-family: 'Google Sans Code', sans-serif;
+color: #c8e0f5;
+padding-left: 60px;
+padding-right: 60px;
+align-content: center;
+align-items: center;
+justify-content: center;
+text-align: center;
+}
+.product-card {
+background-color: #babfc5c2;
+color: #1c2233;
+border-radius: 10px;
+border-color: aqua;
+border-width: 1px;
+border-style: solid;
+padding: 20px;
+margin: 20px;
+width: 55%;
+margin-left: auto;
+margin-right: auto;
+}
+.product-title {
+color: #ffffff
+;
+font-size: 24px;
+}
+.product-price {
+font-size: 20px;
+}
+.product-description {
+font-size: 16px;
+}
+.original-price {
+  color: #ffffff;
+}
+button {
+  background-color: #38e1cd;
+  color: 797879;
+  padding: 12px 20px;
+  margin: 8px 0;
+  border: 5px solid #ffffff;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.special-button {
+  background-color: #ffffff;
+  font-weight: 700;
+}
